@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bazar Privacy Policy</title>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #555;
+      --bg: #f7f6f2;
+      --card: #fff;
+      --accent: #183d35;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: linear-gradient(165deg, #e8efe9 0%, var(--bg) 40%, #f0ebe3 100%);
+      line-height: 1.55;
+    }
+    main {
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 {
+      font-size: 1.85rem;
+      color: var(--accent);
+      margin: 0 0 0.35rem;
+      letter-spacing: -0.02em;
+    }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 1.75rem; }
+    h2 {
+      font-size: 1.15rem;
+      margin: 1.75rem 0 0.5rem;
+      color: var(--accent);
+    }
+    p, li { font-size: 1.02rem; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.35rem 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Bazar Privacy Policy</h1>
+    <p class="meta">Effective date: 4 April 2026</p>
+
+    <h2>1. Who we are</h2>
+    <p>Bazar (“we”, “us”) is a classifieds marketplace mobile app for posting and browsing ads (vehicles, electronics, property), primarily for use in Afghanistan. Staff moderate listings through a separate admin web app that uses the same backend.</p>
+
+    <h2>2. Data we collect</h2>
+    <p><strong>Account (optional registration):</strong> display name; phone number (E.164, used to sign in — marketplace users do not use email); password (stored only as a secure hash).</p>
+    <p><strong>Guest use:</strong> you may browse without an account. Before creating ads or favourites, the app obtains a guest session (JWT). Guest ads and favourites stay tied to that session until you register or lose the stored credentials.</p>
+    <p><strong>Listings you post:</strong> photos (1–10; re-encoded on the server); category, subcategory, and type; title, description, price and currency (AFN or USD); required Afghanistan province; optional street address; optional contact phone on the listing (separate from account phone).</p>
+    <p><strong>Favourites and profile:</strong> which approved ads you mark as favourites; language preference (English, Pashto, or Dari) stored on the device.</p>
+    <p><strong>Technical data:</strong> session tokens for authentication; server access logs may include IP address, timestamps, and request paths.</p>
+    <p><strong>Device permissions:</strong> camera and photo library only when you choose photos for an ad. Tokens on the device are stored in the platform secure store.</p>
+    <p>We do not currently use third-party advertising or analytics SDKs in the mobile app.</p>
+
+    <h2>3. How we use data</h2>
+    <ul>
+      <li>Provide and secure the marketplace (accounts, sessions, posting, favourites).</li>
+      <li>Show approved ads publicly (including photos, title, price, location text, and seller name; account phone may appear as the seller key for registered sellers).</li>
+      <li>Allow staff (administrators and moderators) to review, approve, reject, or remove listings and to manage staff accounts.</li>
+      <li>Enforce ownership, rate limits, and abuse prevention.</li>
+    </ul>
+
+    <h2>4. Sharing</h2>
+    <p>Only approved listings and their associated images are public. Rejected, pending, withdrawn, or sold ads are not shown on the public feed. Moderators and admins can see listing content needed for moderation. We do not sell personal data. Infrastructure providers that run our servers may process data solely to operate the service.</p>
+
+    <h2>5. Retention and deletion</h2>
+    <p>Account data and listings remain while your account exists. <strong>Delete account</strong> (Profile → Settings → Delete account) permanently deletes your account record and personal data (name, phone, password hash), your listings and photos, favourites, and sessions. You are signed out immediately. The same phone number may register later as a new empty account. Guest data is lost if device credentials are cleared or the guest session cannot be restored.</p>
+
+    <h2>6. Children</h2>
+    <p>Bazar is not directed at children under 13. Do not create an account if you are under 13. If you believe a child has provided data, contact us so we can delete it.</p>
+
+    <h2>7. Security</h2>
+    <p>We use HTTPS in production, hashed passwords, server-side authorization, and re-encoded media storage. No method of transmission or storage is perfectly secure.</p>
+
+    <h2>8. Changes</h2>
+    <p>We may update this policy. The effective date at the top will change. Continued use after an update means you accept the revised policy. Material changes should also be reflected in the App Store / Play privacy disclosures.</p>
+
+    <h2>9. Contact</h2>
+    <p>For privacy questions or deletion help, use the support contact published on the Bazar App Store / Google Play listing, or contact the operator who runs this deployment.</p>
+  </main>
+</body>
+</html>
